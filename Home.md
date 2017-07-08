@@ -1,2 +1,2 @@
-# Welcome to the Test-Doc wiki!
-## kasd
+# Point System
+## Deskripsi Projek
