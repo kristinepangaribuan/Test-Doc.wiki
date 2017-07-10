@@ -7,6 +7,7 @@ Point system sekarang ini digunakan sebagai tempat penyimpanan setiap poin dari 
 Prosedur dalam pengelolaan data pada sistem poin yaitu:
 1. Admin dari point system mendaftarkan client(sistem woman talk, opini, dan bolalob) agar client dapat mengakses poin tersebut. 
 2. Admin mendapatkan Access Key(username) dan Secret Key(password), kemudian username dan password tersebut akan dikirim ke user secara manual, misalnya nge-share langsung, face to face, ataupun melalui email.
-Berikut Modeling dari Proses Bisnis Mengelola User
+
+Berikut Modeling dari Proses Bisnis Mengelola User :
 ![bp-login](https://user-images.githubusercontent.com/29851320/28000810-7244112e-6552-11e7-8d6e-16faca5f7d0d.JPG)
 
