@@ -10,4 +10,5 @@ Prosedur dalam pengelolaan data pada sistem poin yaitu:
 
 Berikut Modeling dari Proses Bisnis Mengelola User :
 ![bp-login](https://user-images.githubusercontent.com/29851320/28000810-7244112e-6552-11e7-8d6e-16faca5f7d0d.JPG)
+###Menyimpan Poin
 
