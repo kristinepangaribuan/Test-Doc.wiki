@@ -1,11 +1,11 @@
-# Point System
+                                                               # Point System
+***
+
 ## Deskripsi Projek
 Point system sekarang ini digunakan sebagai tempat penyimpanan setiap poin dari user yang dimiliki oleh setiap masing-masing user pada sistem Woman Talk, Bolalob, dan Opini. Point System masih diimplementasikan di Woman Talk. Point system yang sudah diimplementasikan pada Woman Talk masih berbentuk API(SDK), sehingga aplikasi point yang ada pada Woman Talk berkomunikasi antar backend.
 ## Business Process
 ### Mengelola User
 Penambahan user dilakukan oleh admin dari Point System dimana penambahan tersebut akan dilaporkan oleh sistem klien kepada admin Point System. 
-***
-
 Prosedur dalam pengelolaan data pada sistem poin yaitu:
 1. Admin dari point system mendaftarkan client(sistem woman talk, opini, dan bolalob) agar client dapat mengakses poin tersebut. 
 2. Admin mendapatkan Access Key(username) dan Secret Key(password), kemudian username dan password tersebut akan dikirim ke user secara manual melalui email.
